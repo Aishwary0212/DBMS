@@ -1,0 +1,2 @@
+ALTER TABLE Dept
+RENAME TO remDept;
